@@ -1,0 +1,41 @@
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+          font-family: "Open Sans", sans-serif;
+          
+          
+    }
+
+    body {
+        background-image: url('pexels-marek-piwnicki-3907296-35481508.jpg');
+        background-repeat: no-repeat;
+        background-position: center;
+        background-size: cover;
+
+    }
+
+    form {
+        height: 600px;
+        width: 500px;
+        border: 1px solid rgba(126, 126, 126, 0.538);
+        border-radius: 10px;
+        /* background-color: white; */
+        filter: drop-shadow(5px 5px 10px rgba(210, 207, 207, 0.252));
+        backdrop-filter: blur(5px);
+        background: rgba(255, 255, 255, 0.458);
+    }
+
+    .input-group {
+        background-color: #ffff !important;
+    }
+
+    .input-group-text {
+        background-color: #ffff !important;
+
+    }
+
+    .country-code {
+        border: 1px solid white !important;
+
+    }
