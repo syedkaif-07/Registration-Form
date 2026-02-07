@@ -26,28 +26,28 @@
     <span class="text-center fs-3 header d-flex justify-content-center mb-2 ">Registration Form!</span>
 
     <div class="d-flex justify-content-center">
-        <form id="Myform" class=" form-box p-4  ">
-            <div class="mb-1">
+        <form id="Myform" class=" form-box p-4"   >
+            <div class="mb-1" id="ParentName">
                 <label>Full Name</label>
-                <input type="text" class="form-control" placeholder="Enter the UserName" id="Name" required>
+                <input type="text" class="form-control" placeholder="Full Name" id="Name" required>
             </div>
-            <div class="mb-1">
+            <div class="mb-1" id="EmailParent">
                 <label>Email Address</label>
-                <input  type="email" class="form-control" placeholder="Enter the Email Address" required id="Email">
+                <input  type="email" class="form-control" placeholder="ABC@Gmail.com" required id="Email">
             </div>
 
-            <div class="mb-1">
+            <div class="mb-1" id="NumberParent">
                 <label>Contact</label>
-                <div class="contact-wrapper border rounded" id="NumberConatiner">
-                    <span class="input-group-text p-0 border-0">
-                        <select class="country-code" id="Countrycode">
+                <div class="contact-wrapper" >
+                    <span class="input-group-text  border-0">
+                        <select class="country-code " id="Countrycode">
                             <option value="+92">+92</option>
                             <option value="+91">+91</option>
                             <option value="+1">+1</option>
                             <option value="+44">+44</option>
                         </select>
                     </span>
-                    <input type="tel" class="contact-input" placeholder="Enter the Contact Number" id="Contact">
+                    <input type="tel" class="contact-input" placeholder="03XXXX-XXXX" id="Contact">
                 </div>  
             </div>
             <div>
@@ -61,7 +61,7 @@
                         </div>
                     </div>
 
-                    <div class="col-md-6 mt-1 ">
+                    <div class="col-md-6 mt-1">
                         <label>Confirm Password</label>
                         <div class="input-password">
                             <input type="password" class="form-control " placeholder="Confirm Password "
@@ -71,14 +71,23 @@
                     </div>
                 </div>
             </div>
+
+            <div class="row mt-2" id="CnicCard">
+                <div class="col-md-12" id="Id">
+                    <label>Identity Card Num..</label>
+                    <div class="mt-1">
+                    <input id="IdInput" type="tel" class="form-control" placeholder="41304-XXXXXX-X">
+                </div>
+                </div>
+            </div>
             
 
                 <!-- Radio -->
-                <div class="row mt-3">
-                    <div class="col-md-10">
-                        <label id="Preferences">Preferences</label>
-                        <input id="Male" class="form-check-input" type="radio" name="gender" required value="Male">
-                        <label class="form-check-label">Male</label>
+                <div class="row mt-3" >
+                    <div class="col-md-10 " id="Preference">
+                        <label id="Preferences">Preferences :</label>
+                        <input id="Male" class="form-check-input ms-3" type="radio" name="gender" required value="Male">
+                        <label class="form-check-label ">Male</label>
                         <input id="female" class="form-check-input" type="radio" name="gender" required value="female">
                         <label class="form-check-label">Female</label>
                         <input id="other" class="form-check-input" type="radio" name="gender" required value="other">
@@ -104,7 +113,7 @@
                     <div class="row mt-1">
                         <label class="mt-2">Occupation...</label>
                         <div class="mt-2 col-md-12">
-                            <select name="Occupation" id="selectbox" class="col-md-12 p-1 bg-transparent border-1 border-muted" value="select a type"
+                            <select  name="Occupation" id="selectbox" class="col-md-12 p-1 bg-transparent border-1 border-muted" value="select a type"
                                 required>
                                 <option value="">Select a Occupation...</option>
                                 <option value="Student">Student</option>
@@ -121,13 +130,13 @@
                         </div>
                         <div class="col-md-12 mt-2 d-flex align-items-center gap-4">
                             <img id="preview" src="" alt="">
-                            <input   type="file" id="imageinput" accept="image/*" required>
+                            <input  type="file" id="imageinput" accept="image/*" required>
                         </div>
                     </div>
 
                     <div class="row ">
                         <div class="col-md-12 d-flex gap-4 justify-content-center mt-5 ">
-                            <button type="submit" id="submit" onclick="Submit()"
+                            <button type="submit" id="submitbtn" onclick="Submit()"
                                 class="w-25 p-2  bg-primary rounded fw-bold border text-light">Submit</button>
                             <button id="reset" type="reset"
                                 class="w-25 p-2 border-primary border text-dark fw-bold rounded bg-transparent ">Clear</button>

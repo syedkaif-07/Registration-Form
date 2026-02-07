@@ -8,14 +8,7 @@
 
     body {
         min-height: 100vh;
-        background: linear-gradient(to bottom,
-                #66727c18,
-                /* Cool Blue Top */
-                #94c4df,
-                /* Aqua / Sky Middle */
-                #f0f9ff
-                /* Soft White Clouds Bottom */
-            );
+               background: linear-gradient(to right, #fbc2eb, #a6c1ee);
         width: 100%;
         background-repeat: no-repeat;
              font-weight: bold;
@@ -33,7 +26,7 @@
     }
 
     .header {
-        background: linear-gradient(rgba(0, 30, 58, 0.524), rgb(140, 157, 216), rgb(158, 234, 149));
+        background: linear-gradient(rgba(231, 235, 240, 0.524), rgb(255, 255, 255), rgb(158, 234, 149));
         background-clip: text;
         color: transparent;
     }
@@ -45,15 +38,8 @@
         /* background-color: white; */
         /* filter: drop-shadow(5px 5px 10px rgba(10, 9, 9, 0.252)); */
         backdrop-filter: blur(7px);
-     background: linear-gradient(to bottom,
-                #98c2e518,
-                /* Cool Blue Top */
-                #bfd5e1,
-                /* Aqua / Sky Middle */
-                #c1f6df
-                /* Soft White Clouds Bottom */
-            );
-            border: 2px solid rgb(82, 226, 255);
+            background: linear-gradient(to right, #fbc2eb, #a6c1ee);
+            border: 2px solid rgba(73, 75, 75, 0.42);
             margin-bottom: 10px;
     }
 
@@ -99,7 +85,9 @@
     border: 1px solid #ced4da;
     border-radius: 6px;
     transition: all 0.3s ease;
+    background-color: white;
 }
+
 
 
 /* focus effect PURE div par */
@@ -108,17 +96,28 @@
     box-shadow: 0 0 0 0.25rem rgba(13, 110, 253, 0.25);
 }
 
+.contact-wrapper .input-group-text {
+    border: none !important;
+    background: transparent !important;
+    padding: 0;
+}
+
+
 /* select */
 .country-code {
-    border: none;
-    padding: 6px 10px;
+    border: none !important;
     outline: none;
+    padding: 6px 8px;
+    background: transparent;
+    /* appearance: none; */
 }
+
 
 /* input */
 .contact-input {
-    border: none;
-    flex: 1;
-    padding: 7px 10px;
+    border: none !important;
     outline: none;
+    flex: 1;
+    padding: 6px 11px;
+    background: transparent;
 }
